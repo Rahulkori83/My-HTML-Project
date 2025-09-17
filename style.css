@@ -1,0 +1,141 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #fdf6f0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #6b4f4f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Images */
+img {
+    display: block;
+    max-width: 400px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Sections & Articles */
+section, article {
+    padding: 20px;
+}
+
+/* Table (Menu Page) */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #ddd;
+}
+
+/* Store Hours Page (dl list) */
+dl {
+    margin: 20px auto;
+    width: 50%;
+    text-align: left;
+}
+
+dt {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+dd {
+    margin-left: 20px;
+    color: #444;
+}
+
+/* Contact Page (form elements) */
+fieldset {
+    border: 2px solid #6b4f4f;
+    border-radius: 8px;
+    padding: 15px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 600px;
+    background: #fff8f5;
+}
+
+legend {
+    font-weight: bold;
+    color: #6b4f4f;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+button {
+    background-color: #6b4f4f;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #543636;
+}
+
+/* Footer */
+footer {
+    background: #6b4f4f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
